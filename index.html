@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-br"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spartan Protection | Defesa Absoluta para Lineage 2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    
+<link rel="stylesheet" href="css/style.css"></head>
+<body x-data="{ mobileMenu: false }">
+
+    <!-- Barra de Navegação -->
+    <nav class="fixed w-full z-50 bg-black/95 backdrop-blur-lg border-b border-red-900/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logótipo -->
+                <div class="flex items-center">
+                    <img src="https://imgur.com/Cap7TMZ.png" alt="Logótipo Spartan" class="h-10 md:h-12 w-auto mr-3 filter drop-shadow-[0_0_5px_rgba(239,68,68,0.5)]">
+                    <div class="flex flex-col items-center">
+                        <span class="text-xl md:text-2xl font-black red-gradient tracking-tighter leading-none">SPARTAN</span>
+                        <span class="text-[8px] md:text-[10px] font-bold text-white tracking-[0.3em] font-black tracking-[0.3em] leading-none mt-[-2px]">PROTECTION</span>
+                    </div>
+                </div>
+
+                <!-- Links Desktop -->
+                <div class="hidden lg:flex space-x-8 font-semibold">
+                    <a href="#recursos" class="text-gray-400 hover:text-red-500 transition text-sm uppercase tracking-wider">Recursos</a>
+                    <a href="#analise" class="text-gray-400 hover:text-red-500 transition text-sm uppercase tracking-wider">Análise</a>
+                    <a href="#planos" class="text-gray-400 hover:text-red-500 transition text-sm uppercase tracking-wider">Preços</a>
+                    <a href="#faq" class="text-gray-400 hover:text-red-500 transition text-sm uppercase tracking-wider">FAQ</a>
+                </div>
+
+                <!-- CTA e Alternância Móvel -->
+                <div class="flex items-center space-x-4">
+                    <a href="https://api.whatsapp.com/send/?phone=5522981562591&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" class="hidden sm:inline-flex btn-red font-bold py-2.5 px-6 rounded-lg uppercase tracking-wider text-xs">CONTRATAR AGORA</a>
+                    <button @click="mobileMenu = !mobileMenu" class="lg:hidden text-gray-300 p-2 focus:outline-none">
+                        <i class="fas fa-bars text-2xl" x-show="!mobileMenu"></i>
+                        <i class="fas fa-times text-2xl" x-show="mobileMenu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Móvel -->
+        <div x-show="mobileMenu" x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 -translate-y-4" x-transition:enter-end="opacity-100 translate-y-0" class="lg:hidden bg-zinc-950 border-b border-red-900/30 px-4 py-8 space-y-4 absolute w-full left-0 shadow-2xl">
+            <a href="#recursos" @click="mobileMenu = false" class="block text-lg font-bold text-gray-300 hover:text-red-500">Recursos</a>
+            <a href="#analise" @click="mobileMenu = false" class="block text-lg font-bold text-gray-300 hover:text-red-500">Análise</a>
+            <a href="#planos" @click="mobileMenu = false" class="block text-lg font-bold text-gray-300 hover:text-red-500">Preços</a>
+            <a href="#faq" @click="mobileMenu = false" class="block text-lg font-bold text-gray-300 hover:text-red-500">FAQ</a>
+            <a href="https://api.whatsapp.com/send/?phone=5522981562591&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" @click="mobileMenu = false" class="block btn-red text-center font-bold py-4 px-6 rounded-xl uppercase tracking-wider">CONTRATAR AGORA</a>
+        </div>
+    </nav>
+
+    <!-- Secção Hero -->
+    <section class="relative pt-32 pb-16 md:pt-40 md:pb-32 overflow-hidden px-4">
+        <!-- Background Image com Opacidade Reduzida -->
+        <div class="absolute inset-0 z-0 opacity-5 pointer-events-none bg-center bg-cover" style="background-image: url('https://images8.alphacoders.com/381/381939.jpg');"></div>
+        <!-- Gradiente na parte inferior da imagem do Hero -->
+        <div class="absolute inset-x-0 bottom-0 h-48 z-10 bg-gradient-to-t from-[#080808] to-transparent pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-20 text-center">
+            <div class="mb-12 flex justify-center">
+                <div class="relative inline-block">
+                    <!-- Glow da Logo Removido (Removido drop-shadow avermelhado) -->
+                    <img src="https://imgur.com/Cap7TMZ.png" alt="Capacete Spartan" class="h-48 md:h-72 lg:h-80 w-auto relative z-10 animate-float">
+                </div>
+            </div>
+
+            <h1 class="text-huge md:text-6xl lg:text-7xl font-black mb-6 tracking-tight leading-tight uppercase">
+                Sinta o Poder da <br><span class="red-gradient">Defesa Imortal</span>
+            </h1>
+            <p class="text-base md:text-xl text-gray-400 max-w-3xl mx-auto mb-10 leading-relaxed px-2">
+                O Spartan é uma proteção antibot cliente-servidor para o jogo Lineage 2. Ele oferece criptografia adicional do tráfego entre o jogador e o servidor, impedindo spoofing e tentativas de modificação de pacotes de rede, além de proteger contra todos os tipos conhecidos de bots e softwares de hacking.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 px-6 max-w-md mx-auto sm:max-w-none">
+                <a href="https://api.whatsapp.com/send/?phone=5522981562591&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" class="btn-red font-bold py-4 px-10 rounded-xl text-lg w-full sm:w-auto">
+                    <i class="fas fa-shield-alt mr-3"></i> INICIAR PROTEÇÃO
+                </a>
+                <a href="#recursos" class="bg-zinc-900/50 border border-white/10 hover:border-red-500/50 py-4 px-10 rounded-xl text-lg font-bold transition w-full sm:w-auto">
+                    EXPLORAR RECURSOS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Experiência / Estatísticas -->
+    <section class="py-16 md:py-24 bg-black border-y border-red-950/40">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12 lg:items-center">
+                <div class="lg:w-1/2 space-y-4 text-center lg:text-left">
+                    <h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter leading-tight red-gradient pt-4">Experiência</h2>
+                    <h3 class="text-2xl md:text-4xl font-bold text-white tracking-tighter uppercase leading-tight">A chave para o sucesso</h3>
+                    <p class="text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Nos últimos anos, 9 em cada 10 servidores de jogo escolheram o Spartan. Estamos constantemente aprimorando nossas soluções e oferecendo o mais alto nível de proteção do mercado.
+                    </p>
+                </div>
+
+                <div class="lg:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-6 h-full items-stretch">
+                    <div class="card-glass p-8 rounded-3xl border-red-900/20 flex flex-col items-center justify-center text-center group min-h-[220px]">
+                        <div class="text-5xl md:text-6xl font-black red-gradient mb-3 group-hover:scale-110 transition-transform">90%</div>
+                        <div class="text-gray-300 uppercase text-xs md:text-sm tracking-[0.2em] font-black">Quota de Mercado</div>
+                        <div class="mt-4 h-1 w-12 bg-red-600 rounded-full opacity-50"></div>
+                    </div>
+                    
+                    <div class="card-glass p-8 rounded-3xl border-red-900/20 flex flex-col items-center justify-center text-center group min-h-[220px]">
+                        <div class="text-2xl md:text-4xl font-black uppercase mb-3 red-gradient group-hover:scale-110 transition-transform tracking-tighter">Interlude</div>
+                        <div class="text-gray-300 uppercase text-xs md:text-sm tracking-[0.2em] font-black">Suporte Total</div>
+                        <div class="mt-4 h-1 w-12 bg-red-600 rounded-full opacity-50"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Recursos -->
+    <section id="recursos" class="py-24 max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16 md:mb-20">
+            <h2 class="text-3xl md:text-5xl font-black mb-4 uppercase tracking-tighter">Recursos de <span class="red-gradient">Elite</span></h2>
+            <div class="h-1 w-20 bg-red-600 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            <div class="card-glass p-8 rounded-2xl relative overflow-hidden group">
+                <div class="w-14 h-14 bg-red-950/30 border border-red-900/30 rounded-xl flex items-center justify-center mb-6 text-red-500 text-2xl">
+                    <i class="fas fa-sync-alt"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Atualizações automáticas</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Você sempre utiliza a versão mais recente do programa, com o mais alto nível de proteção. Download em alta velocidade em todas as regiões do mundo.</p>
+            </div>
+            <div class="card-glass p-8 rounded-2xl relative overflow-hidden group">
+                <div class="w-14 h-14 bg-red-950/30 border border-red-900/30 rounded-xl flex items-center justify-center mb-6 text-red-500 text-2xl">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Algoritmos confiáveis</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Desenvolvemos formas de bloquear malwares em um nível muito baixo do sistema, combatendo até ameaças anteriormente desconhecidas.</p>
+            </div>
+            <div class="card-glass p-8 rounded-2xl relative overflow-hidden group">
+                <div class="w-14 h-14 bg-red-950/30 border border-red-900/30 rounded-xl flex items-center justify-center mb-6 text-red-500 text-2xl">
+                    <i class="fas fa-keyboard"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Proteção contra emulações</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Solução 100% eficaz para bloquear cliques de rato e pressões de teclado emuladas por bots conhecidos e softwares desconhecidos.</p>
+            </div>
+            <div class="card-glass p-8 rounded-2xl relative overflow-hidden group">
+                <div class="w-14 h-14 bg-red-950/30 border border-red-900/30 rounded-xl flex items-center justify-center mb-6 text-red-500 text-2xl">
+                    <i class="fas fa-plus-circle"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Novos recursos para o cliente</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">O Spartan expande os recursos do cliente do Lineage II. Os seus jogadores terão uma nova experiência imersiva dentro do jogo.</p>
+            </div>
+            <div class="card-glass p-8 rounded-2xl relative overflow-hidden group">
+                <div class="w-14 h-14 bg-red-950/30 border border-red-900/30 rounded-xl flex items-center justify-center mb-6 text-red-500 text-2xl">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Ferramentas de análise</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">A infraestrutura oferece acesso a dados analíticos e informações úteis sobre os jogadores e tendências do público do servidor.</p>
+            </div>
+            <div class="card-glass p-8 rounded-2xl relative overflow-hidden group">
+                <div class="w-14 h-14 bg-red-950/30 border border-red-900/30 rounded-xl flex items-center justify-center mb-6 text-red-500 text-2xl">
+                    <i class="fas fa-shield-virus"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Crônicas suportadas</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Compatível com a crônica Interlude do Lineage II, garantindo total integração e estabilidade absoluta para o seu servidor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Análise -->
+    <section id="analise" class="py-20 md:py-32 bg-spartan-dark border-y border-red-950/20 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <h2 class="text-3xl md:text-5xl font-black mb-6 leading-tight uppercase">Dados em <br><span class="red-gradient">Tempo Real</span></h2>
+                <p class="text-gray-400 text-base md:text-lg mb-8 leading-relaxed">
+                    A nossa infraestrutura oferece acesso a dados analíticos e outras informações cruciais sobre o comportamento dos seus jogadores e as tendências do seu público.
+                </p>
+                <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+                    <div class="flex items-center px-4 py-3 bg-white/5 rounded-xl border border-white/5">
+                        <i class="fas fa-chart-pie text-red-500 mr-3"></i>
+                        <span class="text-sm font-semibold uppercase tracking-wider text-gray-200">Análise de tendências</span>
+                    </div>
+                    <div class="flex items-center px-4 py-3 bg-white/5 rounded-xl border border-white/5">
+                        <i class="fas fa-user-check text-red-500 mr-3"></i>
+                        <span class="text-sm font-semibold uppercase tracking-wider text-gray-200">Comportamento do utilizador</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2 w-full">
+                <div class="bg-zinc-900/80 p-2 rounded-2xl border border-red-900/30 shadow-2xl overflow-hidden">
+                    <div class="bg-black rounded-xl p-6 font-mono text-[11px] md:text-xs leading-relaxed max-h-[300px] overflow-y-auto">
+                        <p class="text-red-500 mb-2 font-bold">[SPARTAN ANALYTICS V2.4]</p>
+                        <p class="text-gray-500">[21:44:01] Secure Tunnel established via TLS 1.3</p>
+                        <p class="text-green-500">[21:44:02] Client Hash Verified: VALID</p>
+                        <p class="text-gray-500">[21:45:12] Monitoring process hooks...</p>
+                        <div class="my-2 p-2 bg-red-950/30 border-l-2 border-red-600">
+                            <p class="text-red-400 font-bold">[ALERTA] DLL INJECTION ATTEMPT</p>
+                            <p class="text-red-300">Target: l2.exe | Module: 'adrenaline_x64.dll'</p>
+                            <p class="text-red-300 font-bold">STATUS: INTERCEPTED &amp; BLOCKED</p>
+                        </div>
+                        <p class="text-gray-500">[21:45:13] HWID 88:AF:11:00:2B banned permanently.</p>
+                        <p class="text-white animate-pulse">_</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Planos -->
+    <section id="planos" class="py-24 max-w-7xl mx-auto px-4 pb-12">
+        <div class="text-center mb-16 px-4">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 uppercase tracking-tighter leading-tight">Planos de <span class="red-gradient">Proteção</span></h2>
+            <p class="text-gray-500 max-w-2xl mx-auto">Temos o prazer de apresentar os nossos produtos, desenvolvidos ao longo de anos de experiência.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 items-start max-w-4xl mx-auto">
+            <!-- Plano Start -->
+            <div class="card-glass p-8 md:p-10 rounded-3xl border-white/5 flex flex-col h-full">
+                <div class="mb-8">
+                    <h3 class="text-4xl font-black text-white uppercase tracking-tighter">Start</h3>
+                    <p class="text-gray-400 text-sm mt-2">Ótima escolha para o seu servidor</p>
+                    <div class="mt-6">
+                        <span class="text-xs font-bold text-red-500 uppercase tracking-widest block mb-1">A partir de</span>
+                        <div class="text-5xl font-black text-white">$75<span class="text-sm font-normal text-gray-500">/ Vitalício</span></div>
+                    </div>
+                </div>
+                <ul class="space-y-3 mb-10 flex-grow text-gray-400 text-sm">
+                    <li><i class="fas fa-check text-red-600 mr-3"></i> Anti-cheat nível básico</li>
+                    <li><i class="fas fa-check text-red-600 mr-3"></i> Proteção básica contra bots</li>
+                    <li><i class="fas fa-check text-red-600 mr-3"></i> Criptografia do tráfego de rede</li>
+                    <li><i class="fas fa-check text-red-600 mr-3"></i> Proteção contra packet hack</li>
+                    <li><i class="fas fa-check text-red-600 mr-3"></i> Proteção contra L2Adrenalin e outros</li>
+                    <li><i class="fas fa-check text-red-600 mr-3"></i> Bloqueio de teclas emuladas</li>
+                    <li><i class="fas fa-check text-red-600 mr-3"></i> Melhorias no cliente</li>
+                    <li><i class="fas fa-check text-red-600 mr-3"></i> Bloqueio por HWID</li>
+                </ul>
+                <a href="https://api.whatsapp.com/send/?phone=5522981562591&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" class="w-full py-4 rounded-xl border border-white/10 font-bold uppercase hover:bg-white/10 transition tracking-widest text-xs flex items-center justify-center gap-2">
+                    <i class="fas fa-lock"></i> COMPRA SEGURA
+                </a>
+            </div>
+            
+            <!-- Plano Standard -->
+            <div class="card-glass p-8 md:p-10 rounded-3xl border-red-600/40 bg-red-950/10 flex flex-col h-full relative z-10 shadow-2xl">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-red-600 text-white text-[10px] font-black px-6 py-2 rounded-full uppercase tracking-tighter whitespace-nowrap">Melhor Valor</div>
+                <div class="mb-8">
+                    <h3 class="text-4xl font-black text-white uppercase tracking-tighter">Standard</h3>
+                    <p class="text-gray-300 text-sm mt-2 font-semibold">Proteção de alto nível</p>
+                    <div class="mt-6">
+                        <span class="text-xs font-bold text-red-400 uppercase tracking-widest block mb-1">A partir de</span>
+                        <div class="text-5xl font-black text-white">$120<span class="text-sm font-normal text-gray-500">/ Vitalício</span></div>
+                    </div>
+                </div>
+                <ul class="space-y-3 mb-10 flex-grow text-gray-300 text-sm font-medium">
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Anti-cheat empresarial</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Proteção garantida contra bots</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Criptografia avançada</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Proteção total de pacotes</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Proteção contra ferramentas conhecidas</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Bloqueio de emulação total</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Customização do cliente</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Bloqueio por HWID avançado</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Logótipo personalizado</li>
+                    <li><i class="fas fa-check text-red-500 mr-3"></i> Proteção de arquivos do sistema</li>
+                </ul>
+                <a href="https://api.whatsapp.com/send/?phone=5522981562591&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" class="w-full btn-red py-4 rounded-xl font-bold uppercase tracking-widest text-xs flex items-center justify-center gap-2">
+                    <i class="fas fa-lock"></i> COMPRA SEGURA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adicional e Pós-Compra -->
+    <section class="py-20 bg-black px-4">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12">
+            
+            <div class="flex flex-col h-full">
+                <h3 class="text-2xl font-black uppercase tracking-tighter mb-8 flex items-center gap-3">
+                    <span class="w-8 h-1 bg-red-600"></span> Serviços pós-compra
+                </h3>
+                <div class="space-y-4 mb-8">
+                    <div class="card-glass p-6 rounded-2xl flex justify-between items-center group">
+                        <span class="text-gray-300 font-bold group-hover:text-white transition">Alteração de arquivos do jogo</span>
+                        <span class="text-red-500 font-black">$35</span>
+                    </div>
+                    <div class="card-glass p-6 rounded-2xl flex justify-between items-center group">
+                        <span class="text-gray-300 font-bold group-hover:text-white transition">Alteração de IP</span>
+                        <span class="text-green-500 font-black uppercase text-xs tracking-widest">Grátis!</span>
+                    </div>
+                    <div class="card-glass p-6 rounded-2xl flex justify-between items-center group">
+                        <span class="text-gray-300 font-bold group-hover:text-white transition">Restauração de arquivos perdidos</span>
+                        <span class="text-red-500 font-black">$15</span>
+                    </div>
+                </div>
+
+                <!-- Card "Proteja o seu Legado" -->
+                <div class="mt-auto card-glass p-12 md:p-16 rounded-3xl border-red-600/20 bg-gradient-to-br from-red-950/10 to-transparent relative overflow-hidden group min-h-[450px] flex flex-col justify-center">
+                    <div class="absolute -right-8 -bottom-8 opacity-10 group-hover:opacity-25 transition duration-500 rotate-12">
+                        <i class="fas fa-shield-alt text-[12rem] text-red-600"></i>
+                    </div>
+                    <div class="relative z-10 pr-4">
+                        <h4 class="text-4xl md:text-6xl font-black uppercase tracking-tighter mb-6 leading-tight">
+                            Proteja o <span class="red-gradient py-1">seu Legado</span>
+                        </h4>
+                        <p class="text-gray-200 font-bold text-lg mb-4">9 em cada 10 servidores confiam na Spartan.</p>
+                        <p class="text-gray-400 text-sm max-w-sm leading-relaxed">A hora de profissionalizar o seu projeto é agora. Garanta a estabilidade, a segurança e o futuro próspero do seu servidor.</p>
+                        <div class="mt-8 flex items-center gap-2 text-red-500 font-black uppercase tracking-widest text-xs">
+                           Explore o próximo nível <i class="fas fa-arrow-right animate-pulse"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-2xl font-black uppercase tracking-tighter mb-8 flex items-center gap-3">
+                    <span class="w-8 h-1 bg-red-600"></span> Serviços Adicionais
+                </h3>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="card-glass p-5 rounded-2xl">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Criptografia de arquivos</div>
+                        <div class="text-red-500 font-black text-xl">$15 <span class="text-[10px] text-gray-500 uppercase">/ único</span></div>
+                    </div>
+                    <div class="card-glass p-5 rounded-2xl">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Licença Offline</div>
+                        <div class="text-green-500 font-black text-xl uppercase text-xs tracking-widest">Grátis!</div>
+                    </div>
+                    <div class="card-glass p-5 rounded-2xl col-span-full">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Monitorização da saúde do servidor</div>
+                        <div class="text-red-500 font-black text-xl">$80 <span class="text-[10px] text-gray-500 uppercase">/ único</span></div>
+                    </div>
+                    <div class="card-glass p-5 rounded-2xl col-span-full">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Alteração de interface (mesma plataforma)</div>
+                        <div class="text-red-500 font-black text-xl">$20 <span class="text-[10px] text-gray-500 uppercase">/ único</span></div>
+                    </div>
+                    <div class="card-glass p-5 rounded-2xl">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Coleção de Lobby</div>
+                        <div class="text-red-500 font-black text-xl">$50 <span class="text-[10px] text-gray-500 uppercase">/ vitalício</span></div>
+                    </div>
+                    <div class="card-glass p-5 rounded-2xl">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Logo de inicialização</div>
+                        <div class="text-red-500 font-black text-xl">$100 <span class="text-[10px] text-gray-500 uppercase">/ vitalício</span></div>
+                    </div>
+                    <div class="card-glass p-5 rounded-2xl">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Suporte a idiomas</div>
+                        <div class="text-red-500 font-black text-xl">$300 <span class="text-[10px] text-gray-500 uppercase">/ vitalício</span></div>
+                    </div>
+                    <div class="card-glass p-5 rounded-2xl">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Interface XDAT / L2Editor</div>
+                        <div class="text-red-500 font-black text-xl">$300 <span class="text-[10px] text-gray-500 uppercase">/ vitalício</span></div>
+                    </div>
+                    <div class="card-glass p-5 rounded-2xl col-span-full border-red-900/40">
+                        <div class="text-gray-200 font-bold text-sm mb-2">Dano na tela (Classic para IL/HF)</div>
+                        <div class="text-red-500 font-black text-xl">$300 <span class="text-[10px] text-gray-500 uppercase">/ vitalício</span></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Secção FAQ -->
+    <section id="faq" class="py-24 bg-zinc-950 px-4" x-data="{ active: null }">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-black mb-12 text-center uppercase tracking-tighter">Perguntas <span class="red-gradient">Frequentes</span></h2>
+            
+            <div class="space-y-4">
+                <template x-for="(item, index) in [
+                    {
+                        q: 'Como o Spartan funciona?', 
+                        a: 'Essa é uma pergunta bastante ampla. O Spartan é composto por duas partes: cliente e servidor. A proteção “Cliente” é instalada na pasta do jogo, e a proteção “Servidor” é instalada no seu servidor de jogo. O funcionamento conjunto desses dois componentes impede que o jogador entre no jogo sem os arquivos de proteção, realiza a detecção de bots e garante que todos os demais recursos funcionem corretamente.'
+                    },
+                    {
+                        q: 'Como instalar a proteção no servidor? É necessário ter os “sources”?', 
+                        a: 'O processo de instalação é extremamente simples, porém exige que você tenha ou tenha acesso ao código-fonte do seu servidor. Basta adicionar novos arquivos ao servidor e realizar pequenas alterações na configuração do seu servidor de jogo. Você terá instruções detalhadas disponíveis para a instalação da proteção, e não deverá haver dificuldades. Nossos especialistas estão sempre prontos para ajudar em caso de qualquer problema.'
+                    },
+                    {
+                        q: 'Quantos servidores de jogo posso executar com uma única licença?', 
+                        a: 'Uma licença de proteção é limitada a um único servidor de autenticação (login-server). Não há restrições quanto à quantidade de servidores de jogo registrados nesse servidor de autenticação.'
+                    },
+                    {
+                        q: 'O que significa “Domínio do Login Server”?', 
+                        a: 'Tradicionalmente, utiliza-se um endereço IP para especificar o endereço do servidor de autenticação. Essa opção permite que você utilize um domínio ou subdomínio (por exemplo: auth.lineage2.com) como endereço do login server. Nesse caso, o Spartan utilizará as configurações de DNS do seu domínio para obter o IP atual do servidor de login. A partir da versão 3.0 do Spartan, é possível alterar o endereço do login server gratuitamente a qualquer momento.'
+                    },
+                    {
+                        q: 'A proteção gera carga adicional no computador ou no servidor?', 
+                        a: 'Para executar suas funções, o Spartan utiliza alguns recursos do computador. No entanto, o consumo é tão baixo que você não enfrentará problemas de sobrecarga ou aumento significativo no uso de recursos.'
+                    },
+                    {
+                        q: 'Quais são os requisitos mínimos do sistema?', 
+                        a: 'Lado do Cliente:\nVelocidade mínima de 56 Kb/s | Windows 7, 8, 8.1, 10 | 100 MB de espaço livre | Processador Intel® Core™ 2 Duo 1.8 GHz | 2048 MB de RAM.\n\nLado do Servidor:\nVelocidade mínima de 56 Kb/s | JDK/JRE 8 ou superior | 2048 MB de RAM | Pelo menos 1 GB de espaço livre.'
+                    }
+                ]" :key="index">
+                    <div class="border border-white/5 rounded-2xl overflow-hidden bg-white/[0.02]">
+                        <button @click="active = active === index ? null : index" class="w-full p-5 text-left flex justify-between items-center hover:bg-white/[0.03] transition">
+                            <span class="font-bold text-gray-200 text-sm md:text-base leading-tight" x-text="item.q"></span>
+                            <i class="fas text-red-600 text-xs transition-transform duration-300" :class="active === index ? 'fa-minus' : 'fa-plus'"></i>
+                        </button>
+                        <div x-show="active === index" x-collapse="" class="px-5 pb-5 text-gray-400 text-sm leading-relaxed whitespace-pre-line" x-text="item.a">
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nossos Parceiros -->
+    <section class="py-24 bg-black border-y border-red-950/20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-black mb-4 uppercase tracking-tighter">Nossos <span class="red-gradient">Parceiros</span></h2>
+                <div class="h-1 w-20 bg-red-600 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="card-glass p-10 rounded-3xl flex items-center justify-center group">
+                    <img src="https://i.imgur.com/64kH6Mj.png" alt="Parceiro L2Network" class="max-h-24 md:max-h-32 w-auto opacity-70 group-hover:opacity-100 transition duration-500 filter drop-shadow-[0_0_15px_rgba(255,255,255,0.1)]">
+                </div>
+                <div class="card-glass p-10 rounded-3xl flex items-center justify-center group">
+                    <img src="https://i.imgur.com/AHTUEtI.png" alt="Parceiro UltraHost" class="max-h-24 md:max-h-32 w-auto opacity-70 group-hover:opacity-100 transition duration-500 filter drop-shadow-[0_0_15px_rgba(255,255,255,0.1)]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção CTA Final -->
+    <section id="cta" class="py-20 px-4 overflow-hidden">
+        <div class="max-w-5xl mx-auto relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-red-600 to-red-900 rounded-[2.5rem] blur opacity-25 group-hover:opacity-60 transition duration-1000"></div>
+            <div class="relative bg-zinc-950 p-10 md:p-20 rounded-[2.5rem] border border-red-900/30 text-center">
+                <h2 class="text-4xl md:text-6xl font-black mb-6 uppercase tracking-tighter leading-tight">Proteja o seu <span class="red-gradient">Legado</span></h2>
+                <p class="text-gray-400 text-base md:text-lg mb-10 max-w-2xl mx-auto">
+                    Não espere que os trapaceiros dominem o seu servidor. Implemente a Spartan Protection hoje mesmo.
+                </p>
+                <div class="flex justify-center">
+                    <a href="https://api.whatsapp.com/send/?phone=5522981562591&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" class="btn-red font-black py-6 px-16 rounded-2xl text-xl uppercase tracking-[0.2em] shadow-[0_0_30px_rgba(220,38,38,0.3)] hover:shadow-[0_0_50px_rgba(220,38,38,0.6)] animate-pulse-slow w-full sm:w-auto transform hover:scale-110 transition-all duration-300">
+                        <i class="fas fa-shield-alt mr-4"></i> INICIAR PROTEÇÃO
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="py-20 border-t border-red-950/30 bg-black overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col items-center text-center">
+            
+            <!-- Logotipo Aumentado -->
+            <div class="flex flex-col items-center mb-10">
+                <img src="https://imgur.com/Cap7TMZ.png" alt="Logótipo Spartan" class="h-32 md:h-48 w-auto filter drop-shadow-[0_0_25px_rgba(239,68,68,0.4)]">
+            </div>
+
+            <!-- Ícones Sociais -->
+            <div class="flex space-x-10 text-3xl md:text-4xl mb-10">
+                <a href="https://discord.gg/ygGEUMVb5d" target="_blank" class="social-icon discord-hover" title="Discord">
+                    <i class="fab fa-discord"></i>
+                </a>
+                <a href="https://api.whatsapp.com/send/?phone=5522981562591&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" class="social-icon whatsapp-hover" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+
+            <!-- Copyright Centralizado -->
+            <div class="text-zinc-500 text-xs md:text-sm font-bold uppercase tracking-[0.2em] max-w-2xl leading-relaxed">
+                © 2024 Spartan Protection Systems. <br>
+                <span class="text-zinc-700">Defesa Absoluta para Servidores de Lineage 2.</span>
+            </div>
+            
+        </div>
+    </footer>
+
+    
+
+    <!-- Scripts de Proteção de Conteúdo -->
+    
+
+<script src="js/script.js"></script></body></html>
